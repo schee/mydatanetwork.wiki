@@ -19,3 +19,13 @@ CMS: jekyll on netlfity
 
 Nameserver: cloudflare, netlify or ....
 
+### 
+[demo site:](https://mydata-cms.netlify.com/): https://mydata-cms.netlify.com/
+
+repo: https://github.com/twngo/mydata-cms
+
+#### 待處理問題:
+1. jekyll 版面調整(依貼文或文章性質分類 /_layouts/)
+2. netlify CMS 設定: 方便多人管理者直接在網站後台進行發文或修改
+3. 請大家再對樣式或內容要放什麼給予意見
+
