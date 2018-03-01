@@ -39,6 +39,10 @@ repo: https://github.com/twngo/mydata-cms
      - layouts/page.html
 
 2. netlify CMS 設定: 方便多人管理者直接在網站後台進行發文或修改
+ - 目前已弄好了 netlify CMS 後台,但還需針對不同文章類別性質增加集件(collection / layout)設定, 文章出現的顯示連結等等
+ - 測試多人/權限管理編文(教學文稍後提供)
+
 3. 中英雙語版
+ -  最後再來弄這個
 4. 請大家再對樣式或內容要放什麼給予意見
 
